@@ -1,5 +1,3 @@
-# Working Luminaires
-
 The implementation has been tested with the following luminaires:
 
 | OEM   | Fixture Model  | Firmware Version | Controls | Limitations |
